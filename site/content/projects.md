@@ -9,7 +9,7 @@ draft: false
 | 프로젝트 | 형태 | 내 역할 | 커밋 | 확인 주소 |
 |---|---|---|---|---|
 | 디톡스 PVP | 개인, 초급프로젝트 Term Project | 기획·개발·테스트·배포 전부 | 191 | [코드](https://github.com/kimsungwoon5056-beep/jbnu-term-project) |
-| SimCheong | 4인 팀, 캡스톤 | 횡단보도 탐지, 신호 안내, 차량 추적·AR 개선 | 104 | 비공개 팀 저장소 |
+| SimCheong | 4인 팀, 캡스톤 | 횡단보도 탐지, 신호 안내, 차량 추적·AR 개선 | 104 | [코드](https://github.com/KimKimParkLee/SimCheong) |
 | 올리기 전에 | 개인, 과기부×엘리스 AI 챌린지 출품 | 기획·개발 | 19 | [코드](https://github.com/kimsungwoon5056-beep/olligi-jeone) · [시연](https://kimsungwoon5056-beep.github.io/olligi-jeone/) |
 | 그날 그 무대 | 개인, 한국체육산업개발 공공데이터 활용 경진대회 출품 | 데이터 정리·웹 개발 | 2 | [코드](https://github.com/kimsungwoon5056-beep/olpark-archive) · [시연](https://kimsungwoon5056-beep.github.io/olpark-archive/) |
 | 나르미와 달이의 조달 퀘스트 | 개인, 조달청 AI 게임·콘텐츠 공모전 출품 | 게임 기획·개발 | 7 | [코드](https://github.com/kimsungwoon5056-beep/pps-quest-d2t5g) · [시연](https://kimsungwoon5056-beep.github.io/pps-quest-d2t5g/) |
@@ -62,7 +62,8 @@ Node.js 24 이상에서 `npm ci` → `npm run dev`로 실행합니다. Firebase 
 
 라이다 없이 일반 스마트폰 카메라와 GPS만으로 시각장애인의 보행 중 장애물과 횡단보도를 알려 주는 앱입니다. 이전 학기 프로젝트를 인계받아 4인 팀 캡스톤으로 이어 가고 있습니다.
 
-- **기간과 형태:** 2026년 9월~, 4인 팀 캡스톤, 비공개 팀 저장소
+- **기간과 형태:** 2026년 9월~, 4인 팀 캡스톤
+- **확인 주소:** 팀 저장소 [KimKimParkLee/SimCheong](https://github.com/KimKimParkLee/SimCheong), [내 커밋 목록](https://github.com/KimKimParkLee/SimCheong/commits/main/?author=kimsungwoon5056-beep)
 - **사용 기술:** Unity 6, AR Foundation, Sentis·LiteRT(기기 안 물체 인식), ArcGIS 3D 지형, OpenStreetMap
 
 ### 내가 맡은 일
